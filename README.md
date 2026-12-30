@@ -2,25 +2,25 @@
 
 Windows 10 / 11 · 64 位 · 通用版
 
-**[下载 5.0.18 安装程序（约 284 MiB）](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases/download/v5.0.18/AsoulStudio-5.0.18-Windows-x64-Setup.exe)**　[查看本版公告](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases/tag/v5.0.18)　[所有版本](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases)
+**[下载 5.0.19 安装程序（约 284.5 MiB）](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases/download/v5.0.19/AsoulStudio-5.0.19-Windows-x64-Setup.exe)**　[查看本版公告](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases/tag/v5.0.19)　[所有版本](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases)
 
-**新装、升级、回退都用这一个 EXE。** 可从 5.0.12、5.0.13、5.0.14、5.0.16 或 5.0.17 通用版原位升级。
+**新装、升级、回退都用这一个 EXE。** 可从 5.0.12、5.0.13、5.0.14、5.0.16、5.0.17 或 5.0.18 通用版原位升级。
 
-5.0.18 支持本机语音识别，字幕逐句放进时间线。可导入 TTF 或 OTF 字体，直接在预览画面拖动素材或拖四角缩放。录制中编码、分辨率变化时，可核对原卷后分段归档。
+5.0.19 可在素材库和时间线上按住左键框选，在右键菜单中追加素材、分割片段或分离音频。选中片段后，右侧属性栏显示对应的画面、音频或字幕选项。
 
-安装程序尚未使用 Windows 发布者证书签名，系统可能显示“未知发布者”。请从本页进入正式发布，安装前[核对 SHA-256](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases/download/v5.0.18/SHA256SUMS.txt)。若校验不一致，请停止安装。
+安装程序尚未使用 Windows 发布者证书签名，系统可能显示“未知发布者”。请从本页进入正式发布，安装前[核对 SHA-256](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases/download/v5.0.19/SHA256SUMS.txt)。若校验不一致，请停止安装。
 
 ## 首次安装
 
 运行安装程序，选择新的本机目录，预留至少 2 GB 空间。安装器会从 GyanD 的 GitHub 发布页获取 FFmpeg 8.1.1 并核对文件。离线安装可预先下载[完整的 FFmpeg ZIP](https://github.com/GyanD/codexffmpeg/releases/download/8.1.1/ffmpeg-8.1.1-full_build.zip)，放在安装程序旁边，安装时选择「离线导入」。
 
-安装完成后，从开始菜单打开「Asoul 录播工作台 5.0.18」，或在安装目录双击 `Asoul录播工作台.exe`。建议先运行「部署自检」。
+安装完成后，从开始菜单打开「Asoul 录播工作台 5.0.19」，或在安装目录双击 `Asoul录播工作台.exe`。建议先运行「部署自检」。
 
 ## 升级与回退
 
-1. 先备份个人数据。等录制、导出和上传结束，从托盘完全退出工作台。
+1. 等录制、导出和上传结束，保存工程，从托盘完全退出工作台，再备份工作数据、工程和素材。
 2. 将安装程序放在原工作台目录之外。打开它，点右上角「升级或回退」。选择原来的安装目录，里面应当能直接看到 `app` 和 `SHA256.json`。
-3. 选择「开始升级」。原来的设置、素材、剪辑工程、草稿和组件状态会保留。升级后请保留本机备份及标记，不要将备份发给他人。
+3. 选择「开始升级」。完成后先运行「部署自检」。原来的设置、素材、剪辑工程、草稿和组件状态会保留。升级后请保留本机备份及标记，不要将备份发给他人。
 4. 如遇中断，在同一界面选择「恢复中断」。如需还原程序，选择「回退至原版本」。如需退回 5.0.12，请先卸载升级后新增的 OCR 或训练组件。回退会保留最新个人数据，旧程序可能无法识别新版新增的内容。
 
 原位升级需要完整、与版本匹配的安装目录。其他版本请保留原目录，先核对各版迁移说明。回退前另存一份新版工程和字体文件，避免旧程序回存时丢失新信息。
@@ -33,13 +33,18 @@ Windows 10 / 11 · 64 位 · 通用版
 
 **识别字幕**需要安装了 `faster-whisper` 的本机 Python 环境和完整的 Whisper 模型目录。首次使用时，在剪辑工作区点「关联模型」，在「本机语音模型」中点「关联本机模型」，依次选择 Python 和含 `model.bin` 的模型目录。选好有声范围，点击「识别字幕」。未关联时仍可手写或导入字幕。
 
-**分离音频**可在专业模式中使用。在时间线上单选带声视频，打开「片段属性 → 时间」，在音量下方点「分离音频」。分离后原视频静音，声音可在独立音轨上调整。
+## 专业剪辑常用操作
+
+- **框选**　在素材库或时间线的空白处按住左键拖动。按住 Shift 可追加选择，按住 Ctrl 可切换框内项目的选中状态。
+- **右键菜单**　右键单击素材可追加到时间线，右键单击片段可在播放头处分割。用键盘操作时按 Shift+F10 打开菜单。
+- **分离音频**　在时间线上右键单击带声视频，选择「分离音频」，或单选视频后在右侧「音频」页操作。原视频会静音，分离出的音频可独立移动。
+- **字幕和画面**　可在时间线工具栏点「识别字幕」，在「字幕 → 样式」导入 TTF 或 OTF 字体。选中视频或图片后，在预览画面拖动素材或拖动四角缩放。
 
 ## 更新与校验
 
 升级后首次打开会显示本版说明。可在「设置 → 常规 → 版本更新」手动检查或关闭自动提醒。工作台会验证更新清单签名，安装时间由你决定。
 
-在下载目录打开 PowerShell，可运行 `Get-FileHash .\AsoulStudio-5.0.18-Windows-x64-Setup.exe -Algorithm SHA256`。本版安装程序的校验值为 `d77d3ae0368e9d805671281c2857128b8ab4e4d68a106d64929e1bb0fa55f2be`。
+在下载目录打开 PowerShell，可运行 `Get-FileHash .\AsoulStudio-5.0.19-Windows-x64-Setup.exe -Algorithm SHA256`。本版安装程序的校验值为 `b4ecc2f4ffb33097649e10ee46f7481485b582f05215df209117202e1858d932`。
 
 <details>
 <summary>如何区分本版附件、5.0.14 兼容组件和安装目录中的文件？</summary>
