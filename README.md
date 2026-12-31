@@ -2,19 +2,21 @@
 
 Windows 10 / 11 · 64 位 · 通用版
 
-**[下载 5.0.19 安装程序（约 284.5 MiB）](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases/download/v5.0.19/AsoulStudio-5.0.19-Windows-x64-Setup.exe)**　[查看本版公告](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases/tag/v5.0.19)　[所有版本](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases)
+**[下载 5.0.20 安装程序（约 284.9 MiB）](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases/download/v5.0.20/AsoulStudio-5.0.20-Windows-x64-Setup.exe)**　[查看本版公告](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases/tag/v5.0.20)　[所有版本](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases)
 
-**新装、升级、回退都用这一个 EXE。** 可从 5.0.12、5.0.13、5.0.14、5.0.16、5.0.17 或 5.0.18 通用版原位升级。
+**新装、升级、回退都用这一个 EXE。** 可从 5.0.12、5.0.13、5.0.14、5.0.16、5.0.17、5.0.18 或 5.0.19 通用版原位升级。
 
-5.0.19 可在素材库和时间线上按住左键框选，在右键菜单中追加素材、分割片段或分离音频。选中片段后，右侧属性栏显示对应的画面、音频或字幕选项。
+5.0.20 改进断流恢复和自动切片，支持仅移除本机记录与撤销。新识别的中文字幕默认使用简体。
 
-安装程序尚未使用 Windows 发布者证书签名，系统可能显示“未知发布者”。请从本页进入正式发布，安装前[核对 SHA-256](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases/download/v5.0.19/SHA256SUMS.txt)。若校验不一致，请停止安装。
+**正在使用 5.0.19？** 打开「设置 → 常规 → 版本更新」，点「检查更新」。若下载超时，可使用本页的安装程序原位升级。
+
+安装程序尚未使用 Windows 发布者证书签名，系统可能显示“未知发布者”。请从本页进入正式发布，安装前[核对 SHA-256](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases/download/v5.0.20/SHA256SUMS.txt)。若校验不一致，请停止安装。
 
 ## 首次安装
 
 运行安装程序，选择新的本机目录，预留至少 2 GB 空间。安装器会从 GyanD 的 GitHub 发布页获取 FFmpeg 8.1.1 并核对文件。离线安装可预先下载[完整的 FFmpeg ZIP](https://github.com/GyanD/codexffmpeg/releases/download/8.1.1/ffmpeg-8.1.1-full_build.zip)，放在安装程序旁边，安装时选择「离线导入」。
 
-安装完成后，从开始菜单打开「Asoul 录播工作台 5.0.19」，或在安装目录双击 `Asoul录播工作台.exe`。建议先运行「部署自检」。
+安装完成后，从开始菜单打开「Asoul 录播工作台 5.0.20」，或在安装目录双击 `Asoul录播工作台.exe`。建议先运行「部署自检」。
 
 ## 升级与回退
 
@@ -44,7 +46,7 @@ Windows 10 / 11 · 64 位 · 通用版
 
 升级后首次打开会显示本版说明。可在「设置 → 常规 → 版本更新」手动检查或关闭自动提醒。工作台会验证更新清单签名，安装时间由你决定。
 
-在下载目录打开 PowerShell，可运行 `Get-FileHash .\AsoulStudio-5.0.19-Windows-x64-Setup.exe -Algorithm SHA256`。本版安装程序的校验值为 `b4ecc2f4ffb33097649e10ee46f7481485b582f05215df209117202e1858d932`。
+在下载目录打开 PowerShell，可运行 `Get-FileHash .\AsoulStudio-5.0.20-Windows-x64-Setup.exe -Algorithm SHA256`。本版安装程序的校验值为 `ff07ca0c61fd75bde2f11e3416ec97eaac5b20e18c21f48b198b695d77b87871`。
 
 <details>
 <summary>如何区分本版附件、5.0.14 兼容组件和安装目录中的文件？</summary>
