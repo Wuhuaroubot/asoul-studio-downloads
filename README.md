@@ -2,21 +2,24 @@
 
 Windows 10 / 11 · 64 位 · 通用版
 
-**[下载 5.0.20 安装程序（约 284.9 MiB）](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases/download/v5.0.20/AsoulStudio-5.0.20-Windows-x64-Setup.exe)**　[查看本版公告](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases/tag/v5.0.20)　[所有版本](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases)
+**[下载 5.0.21 安装程序（约 285.3 MiB）](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases/download/v5.0.21/AsoulStudio-5.0.21-Windows-x64-Setup.exe)**　[查看本版公告](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases/tag/v5.0.21)　[所有版本](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases)
 
-**新装、升级、回退都用这一个 EXE。** 可从 5.0.12、5.0.13、5.0.14、5.0.16、5.0.17、5.0.18 或 5.0.19 通用版原位升级。
+**新装、升级、回退都用这一个 EXE。** 可从 5.0.12、5.0.13、5.0.14、5.0.16、5.0.17、5.0.18、5.0.19 或 5.0.20 通用版原位升级。
 
-5.0.20 改进断流恢复和自动切片，支持仅移除本机记录与撤销。新识别的中文字幕默认使用简体。
+5.0.21 增加录制画质提醒和实时切点修正建议。可按直播间或单场选择仅留本机或仅存草稿，也能给自动和批量导出指定规格与码率。
 
-**正在使用 5.0.19？** 打开「设置 → 常规 → 版本更新」，点「检查更新」。若下载超时，可使用本页的安装程序原位升级。
+- **选择稿件去向**　在「内置录制」或「投稿授权」设置房间默认值，只影响新场次。已登记的场次请在「录播场次 → 场景与去向」单独选择。仅存草稿仍需授权，恢复原规则可能自动发布。
+- **选择导出画质**　在「设置 → 画质与封面」或「切片规则」选择导出预设。自动模式沿用原有超分开关，指定原画或固定规格会跳过超分。批量导出可以单独选择。
 
-安装程序尚未使用 Windows 发布者证书签名，系统可能显示“未知发布者”。请从本页进入正式发布，安装前[核对 SHA-256](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases/download/v5.0.20/SHA256SUMS.txt)。若校验不一致，请停止安装。
+**正在使用 5.0.20？** 打开「设置 → 常规 → 版本更新」，点「检查更新」。若下载超时，可使用本页的安装程序原位升级。
+
+安装程序尚未使用 Windows 发布者证书签名，系统可能显示“未知发布者”。请从本页进入正式发布，安装前[核对 SHA-256](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases/download/v5.0.21/SHA256SUMS.txt)。若校验不一致，请停止安装。
 
 ## 首次安装
 
 运行安装程序，选择新的本机目录，预留至少 2 GB 空间。安装器会从 GyanD 的 GitHub 发布页获取 FFmpeg 8.1.1 并核对文件。离线安装可预先下载[完整的 FFmpeg ZIP](https://github.com/GyanD/codexffmpeg/releases/download/8.1.1/ffmpeg-8.1.1-full_build.zip)，放在安装程序旁边，安装时选择「离线导入」。
 
-安装完成后，从开始菜单打开「Asoul 录播工作台 5.0.20」，或在安装目录双击 `Asoul录播工作台.exe`。建议先运行「部署自检」。
+安装完成后，从开始菜单打开「Asoul 录播工作台 5.0.21」，或在安装目录双击 `Asoul录播工作台.exe`。建议先运行「部署自检」。
 
 ## 升级与回退
 
@@ -25,13 +28,13 @@ Windows 10 / 11 · 64 位 · 通用版
 3. 选择「开始升级」。完成后先运行「部署自检」。原来的设置、素材、剪辑工程、草稿和组件状态会保留。升级后请保留本机备份及标记，不要将备份发给他人。
 4. 如遇中断，在同一界面选择「恢复中断」。如需还原程序，选择「回退至原版本」。如需退回 5.0.12，请先卸载升级后新增的 OCR 或训练组件。回退会保留最新个人数据，旧程序可能无法识别新版新增的内容。
 
-原位升级需要完整、与版本匹配的安装目录。其他版本请保留原目录，先核对各版迁移说明。回退前另存一份新版工程和字体文件，避免旧程序回存时丢失新信息。
+原位升级需要完整、与版本匹配的安装目录。其他版本请保留原目录，先核对各版迁移说明。回退前请关闭自动投稿，并在还原后核对授权，旧版可能无法识别新版稿件去向。另存一份新版工程和字体文件，避免旧程序回存时丢失新信息。
 
 ## 按需获取模型
 
 打开「设置 → 组件与模型」。录制和手动剪辑可以直接使用。要使用自动切片，请先下载歌舞识别模型。已经合卷的录播可以在模型就绪后继续分析。报幕与歌词识别、本机训练和 NVIDIA 超分可分别下载。识别模型下载后立即生效。其他组件需完全退出并重开工作台。超分还需兼容的硬件和驱动，经确认后从 [NVEnc 官方发布页](https://github.com/rigaya/NVEnc/releases/tag/9.44) 获取工具。
 
-工作台会核对资源完整性。网络不便时可以从 [5.0.14 组件附件](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases/tag/v5.0.14) 下载原版 ZIP，使用「导入 ZIP」。离线安装超分时，还需将官方 `NVEncC_9.44_x64.7z` 放在 VSR ZIP 旁。
+工作台会核对资源完整性。网络不便时可以从 [5.0.14 组件附件](https://github.com/Wuhuaroubot/asoul-studio-downloads/releases/tag/v5.0.14) 下载原版 ZIP，使用「导入 ZIP」。导入的模型包校验后先暂存。如有场次暂停留待续录，先结束该场次，再完全退出并重启工作台。离线安装超分时，还需将官方 `NVEncC_9.44_x64.7z` 放在 VSR ZIP 旁。
 
 **识别字幕**需要安装了 `faster-whisper` 的本机 Python 环境和完整的 Whisper 模型目录。首次使用时，在剪辑工作区点「关联模型」，在「本机语音模型」中点「关联本机模型」，依次选择 Python 和含 `model.bin` 的模型目录。选好有声范围，点击「识别字幕」。未关联时仍可手写或导入字幕。
 
@@ -46,7 +49,7 @@ Windows 10 / 11 · 64 位 · 通用版
 
 升级后首次打开会显示本版说明。可在「设置 → 常规 → 版本更新」手动检查或关闭自动提醒。工作台会验证更新清单签名，安装时间由你决定。
 
-在下载目录打开 PowerShell，可运行 `Get-FileHash .\AsoulStudio-5.0.20-Windows-x64-Setup.exe -Algorithm SHA256`。本版安装程序的校验值为 `ff07ca0c61fd75bde2f11e3416ec97eaac5b20e18c21f48b198b695d77b87871`。
+在下载目录打开 PowerShell，可运行 `Get-FileHash .\AsoulStudio-5.0.21-Windows-x64-Setup.exe -Algorithm SHA256`。本版安装程序的校验值为 `d0edcf1ba8f89f88f9dcdcf67cfeb7366fb2bc95a95e9d204d1b93475a554342`。
 
 <details>
 <summary>如何区分本版附件、5.0.14 兼容组件和安装目录中的文件？</summary>
